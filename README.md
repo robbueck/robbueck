@@ -1,4 +1,3 @@
-[![Bird of the day](https://birdalbum.com/today.svg)](https://birdalbum.com/today/)
 
 <!--
 **robbueck/robbueck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
